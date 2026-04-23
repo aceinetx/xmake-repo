@@ -26,6 +26,7 @@ package("python")
             add_versions("3.13.11", "653e1afc3ff4ffec13d0b03633b9aaf4bf7c129bf17ca81429f92da21c4f932e")
             add_versions("3.13.12", "457b41e1d630b4dca0916aa12e77991a2e2e9f8be85917bfcd39b41723ffc573")
             add_versions("3.14.3", "12bb9251a2aa9800ce27f3af25056e04bc7b356033c5fcee2b6de86206d97751")
+            add_versions("3.14.4", "12bb9251a2aa9800ce27f3af25056e04bc7b356033c5fcee2b6de86206d97751")
         elseif is_arch("x64", "x86_64") or os.arch() == "x64" then
             add_urls("https://github.com/xmake-mirror/python-windows/releases/download/$(version)/python-$(version).win64.zip")
             add_versions("2.7.18", "6680835ed5b818e2c041c7033bea47ace17f6f3b73b0d6efb6ded8598a266754")
@@ -81,6 +82,7 @@ package("python")
         add_versions("3.13.11", "03cfedbe06ce21bc44ce09245e091a77f2fee9ec9be5c52069048a181300b202")
         add_versions("3.13.12", "12e7cb170ad2d1a69aee96a1cc7fc8de5b1e97a2bdac51683a3db016ec9a2996")
         add_versions("3.14.3", "d7fe130d0501ae047ca318fa92aa642603ab6f217901015a1df6ce650d5470cd")
+        add_versions("3.14.4", "b4c059d5895f030e7df9663894ce3732bfa1b32cd3ab2883980266a45ce3cb3b")
     end
 
     add_configs("headeronly", {description = "Use header only version.", default = false, type = "boolean"})
